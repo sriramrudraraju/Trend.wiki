@@ -1,3 +1,3 @@
 # Trend
 
-* [Client](https://github.com/sriramrudraraju/Trend/wiki/Client-Setup)
+* [Client](https://github.com/sriramrudraraju/Trend/wiki/Client)
