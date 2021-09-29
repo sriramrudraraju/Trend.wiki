@@ -30,5 +30,6 @@
 - "start": "node ./bin/www"
 + "start": "tsc && node ./dist/index.js"
 ```
+* Add `cors` library for cross-origin issues from client
 
 
